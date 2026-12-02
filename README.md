@@ -1,3 +1,4 @@
+> **Note:** This project was generated primarily with AI tools as a learning exercise. I did not independently implement it.
 # Student Attendance Management System (SAMS)
 
 ### Malnad College of Engineering, Hassan
